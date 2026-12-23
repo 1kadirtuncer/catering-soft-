@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=65.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cateringsoft"
+version = "3.0.0"
+description = "Çok şirketli (multi-tenant) catering, etkinlik, e-Fatura ve stok takip yazılımı"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+desktop-build = ["pyinstaller>=6.0.0"]
+
+[project.scripts]
+cateringsoft = "cateringsoft.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cateringsoft*"]
+
+[tool.setuptools.package-data]
+cateringsoft = ["static/*"]

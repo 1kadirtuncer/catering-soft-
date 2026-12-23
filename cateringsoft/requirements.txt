@@ -1,0 +1,8 @@
+# CateringSoft Çalışma Zamanı Bağımlılıkları (Runtime Dependencies)
+# -----------------------------------------------------------------
+# CateringSoft çalışma zamanında %100 Python 3.10+ standart kütüphanesiyle
+# (sqlite3, hashlib.scrypt, hmac, http.server, decimal, xml.etree, tkinter, unittest)
+# geliştirilmiştir; harici hiçbir pip paketine ihtiyaç DUYMAZ.
+#
+# Tek tıkla masaüstü (.app / .exe) derlemesi yapmak isterseniz:
+#   python3 -m pip install -r requirements-build.txt
