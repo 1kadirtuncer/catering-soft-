@@ -1,2 +1,0 @@
-# İsteğe bağlı tek tıkla masaüstü uygulama paketleyici (build_desktop.py için)
-pyinstaller>=6.0.0

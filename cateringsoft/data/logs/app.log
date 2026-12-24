@@ -1,4 +1,0 @@
-2026-12-23 02:58:13,489 WARNING  cateringsoft.tenants [Thread-23 (process_request_thread)] SECURITY DEV_LOGIN tenant=alfa ip=127.0.0.1 user=admin
-2026-12-23 02:58:35,093 WARNING  cateringsoft.tenants [Thread-37 (process_request_thread)] SECURITY DEV_LOGIN tenant=beta ip=127.0.0.1 user=admin
-2026-12-23 02:58:37,459 WARNING  cateringsoft.tenants [Thread-41 (process_request_thread)] SECURITY DEV_LOGIN tenant=alfa ip=127.0.0.1 user=admin
-2026-12-23 22:49:59,088 WARNING  cateringsoft.tenants [Thread-418 (process_request_thread)] SECURITY DEV_LOGIN tenant=alfa ip=127.0.0.1 user=admin
